@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Light & Dark Image Analyzer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+
+            <h1>Image Brightness Analyzer</h1>
+            <p class="subtitle">Discover whether your image radiates light or embraces darkness.</p>
+
+            <!-- Upload Area -->
+            <div id="drop-area" class="drop-area">
+                <input type="file" id="fileInput" accept="image/*" hidden />
+                <p>Drag & Drop your image here</p>
+                <span>or</span>
+                <button id="browseBtn">Browse Image</button>
+            </div>
+
+            <!-- Image Display Area -->
+            <div class="image-display">
+                <img id="preview" alt="Preview">
+                <div id="result" class="result"></div>
+            </div>
+
+            <!-- Reset Button -->
+            <button id="resetBtn" class="reset-btn hidden">Reset</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
